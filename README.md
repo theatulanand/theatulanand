@@ -20,25 +20,20 @@
 
 ## About Me
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
-
 I'm a **full-stack developer** from **Patna, India** who enjoys taking products from idea to production — designing the UI, building the APIs, modelling the data and shipping it to the cloud.
 
-I've built software across very different domains — **health tech**, **industrial IoT & telemetry**, **analytics dashboards**, **messaging integrations** and **developer tools**. The domain changes; the goal doesn't: clean, reliable software that people actually use.
+I've worked across **health tech**, **IoT & telemetry**, **analytics** and **developer tools**. The domain changes; the goal doesn't — clean, reliable software that people actually use.
 
-```js
+```ts
 const atul = {
-  role:       "Full-Stack Developer",
-  location:   "Patna, India",
-  domains:    ["Health Tech", "IoT & Telemetry", "Analytics", "Dev Tools"],
-  strengths:  ["End-to-end product builds", "APIs & data modelling", "Cloud & serverless"],
-  exploring:  ["AI-powered features", "Reinforcement learning"],
-  alumniOf:   "Masai School",
-  askMeAbout: ["JavaScript", "React", "Node.js", "PostgreSQL", "AWS"],
+  role:      "Full-Stack Developer",
+  based:     "Patna, India",
+  domains:   ["Health Tech", "IoT", "Analytics", "Dev Tools"],
+  stack:     ["React", "Node.js", "PostgreSQL", "AWS"],
+  exploring: ["AI features", "Reinforcement learning"],
+  alumniOf:  "Masai School",
 };
 ```
-
-<br clear="right"/>
 
 ## What I Do
 
