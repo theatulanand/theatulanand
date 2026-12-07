@@ -1,60 +1,118 @@
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=180&section=header&text=Atul%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/profile-atul-kumar/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://twitter.com/atulanand46">
-      <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-    </a>
-  </div>
-  <img src="https://komarev.com/ghpvc/?username=theatulanand&style=flat-square&color=blue" alt=""/>
-<a href="https://github.com/theatulanand?tab=followers"><img src="https://img.shields.io/github/followers/theatulanand?label=Followers&style=social" alt="GitHub Badge"></a>
-  <h1 color="blue">
-    Hey, I'm Atul Kumar
-  </h1>
-</div>
 <div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=0A66C2&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;I+build+products+end-to-end;Frontend+%C2%B7+Backend+%C2%B7+Cloud+%C2%B7+Data;Health+Tech+%C2%B7+IoT+%C2%B7+Analytics+%C2%B7+Dev+Tools" alt="Typing SVG"/></a>
+
+<br/>
+
+<a href="https://aboutatul.in"><img src="https://img.shields.io/badge/Portfolio-aboutatul.in-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/profile-atul-kumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://twitter.com/atulanand46"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://github.com/theatulanand?tab=followers"><img src="https://img.shields.io/github/followers/theatulanand?label=Followers&style=for-the-badge&color=00C9A7&logo=github" alt="Followers"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=theatulanand&style=flat-square&color=0A66C2&label=Profile+views" alt="Profile views"/>
+
 </div>
 
----
+<br/>
 
-### :man_technologist: About Me :
-I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Patna, India. Keen enthusiast of computer since schooling, love exploring tech funs and new things! 👀
-- :telescope: I’m learning Full Stack Web Development from Masai School.
+## About Me
 
-- :seedling: Exploring Technical Content & Web Techs.
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
 
-- :zap: In my free time, I solve problems on HackerRank, Leetcode & GeeksForGeeks and read about latest upgrading technologies.
+I'm a **full-stack developer** from **Patna, India** who enjoys taking products from idea to production — designing the UI, building the APIs, modelling the data and shipping it to the cloud.
 
+I've built software across very different domains — **health tech**, **industrial IoT & telemetry**, **analytics dashboards**, **messaging integrations** and **developer tools**. The domain changes; the goal doesn't: clean, reliable software that people actually use.
 
----
+```js
+const atul = {
+  role:       "Full-Stack Developer",
+  location:   "Patna, India",
+  domains:    ["Health Tech", "IoT & Telemetry", "Analytics", "Dev Tools"],
+  strengths:  ["End-to-end product builds", "APIs & data modelling", "Cloud & serverless"],
+  exploring:  ["AI-powered features", "Reinforcement learning"],
+  alumniOf:   "Masai School",
+  askMeAbout: ["JavaScript", "React", "Node.js", "PostgreSQL", "AWS"],
+};
+```
 
-### :hammer_and_wrench: Languages and Tools :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="60" height="60"/>&nbsp;
-  <!--<img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;-->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="60" height="60"/>&nbsp;
-  <!--<img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;-->
-<!--   <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="60" height="60"/>&nbsp; -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="60" height="60"/>&nbsp;
-<!--   <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/>&nbsp; -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="60" height="60"/>
+<br clear="right"/>
+
+## What I Do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Frontend</h4>
+      Responsive, data-rich web apps — dashboards, interactive maps, real-time views and clean UI in React.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Backend &amp; APIs</h4>
+      REST services in Node.js / TypeScript, auth, schema validation, background jobs and third-party integrations.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>Data</h4>
+      Relational modelling in PostgreSQL, caching with Redis / Valkey, and analytics pipelines that turn raw data into insight.
+    </td>
+    <td valign="top">
+      <h4>Cloud &amp; AI</h4>
+      Serverless on AWS (Lambda, ElastiCache, Athena) and LLM-powered features with the Gemini API.
+    </td>
+  </tr>
+</table>
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="140"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend &amp; Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,postman,linux&theme=dark" /></td>
+  </tr>
+</table>
+
+## Open Source
+
+- **[Valkey Client](https://marketplace.visualstudio.com/search?term=Valkey%20Client&target=VSCode)** — a VS Code extension to browse and manage Valkey / Redis data right inside the editor.
+
+> More on my [portfolio](https://aboutatul.in) and in the pinned repos below.
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=theatulanand&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theatulanand&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=theatulanand&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=theatulanand&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution graph" width="100%"/>
+
 </div>
 
----
+## Let's Connect
 
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=theatulanand&theme=radical&background=000000)](https://github.com/theatulanand)
+<div align="center">
 
-[![Atul's GitHub stats](https://github-readme-stats.vercel.app/api?username=theatulanand&theme=radical)](https://github.com/theatulanand)
+Always happy to talk about building products, side projects or new opportunities.
+<br/>
+Find me on **[LinkedIn](https://www.linkedin.com/in/profile-atul-kumar/)** or at **[aboutatul.in](https://aboutatul.in)**.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=theatulanand&layout=compact&theme=radical)](https://github.com/theatulanand)
+</div>
 
----
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:0A66C2&height=110&section=footer" width="100%"/>
