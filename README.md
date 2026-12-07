@@ -26,12 +26,12 @@ I've worked across **health tech**, **IoT & telemetry**, **analytics** and **dev
 
 ```ts
 const atul = {
-  role:      "Full-Stack Developer",
-  based:     "Patna, India",
-  domains:   ["Health Tech", "IoT", "Analytics", "Dev Tools"],
-  stack:     ["React", "Node.js", "PostgreSQL", "AWS"],
+  role: "Full-Stack Developer",
+  based: "Patna, India",
+  domains: ["Health Tech", "IoT", "Analytics", "Dev Tools"],
+  stack: ["React", "Node.js", "PostgreSQL", "AWS"],
   exploring: ["AI features", "Reinforcement learning"],
-  alumniOf:  "Masai School",
+  alumniOf: "Masai School",
 };
 ```
 
@@ -91,12 +91,17 @@ const atul = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=theatulanand&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theatulanand&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" alt="Top languages"/>
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=theatulanand&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%"/>
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" width="49%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=theatulanand&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution graph" width="100%"/>
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="49%"/>
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="49%"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=theatulanand&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" width="100%"/>
 
 </div>
 
